@@ -249,5 +249,5 @@ def create_pdf(output_path):
     print(f"PDF generated successfully at: {output_path}")
 
 if __name__ == "__main__":
-    out = r"C:\Users\arsha\.gemini\antigravity\scratch\sih-projects\KisanConnect\KisanConnect_Complete_Code_Guide.pdf"
+    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "KisanConnect_Complete_Code_Guide.pdf")
     create_pdf(out)

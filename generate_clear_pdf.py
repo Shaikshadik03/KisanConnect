@@ -287,5 +287,5 @@ def build_pdf(output_pdf_path):
     print(f"Clear PDF successfully built at: {output_pdf_path}")
 
 if __name__ == "__main__":
-    out_pdf = r"C:\Users\arsha\.gemini\antigravity\scratch\sih-projects\KisanConnect\KisanConnect_Complete_Code_Guide.pdf"
+    out_pdf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "KisanConnect_Complete_Code_Guide.pdf")
     build_pdf(out_pdf)

@@ -170,5 +170,5 @@ def generate_pdf(output_path):
     print("3-File Simple PDF created successfully!")
 
 if __name__ == "__main__":
-    out_pdf = r"C:\Users\arsha\.gemini\antigravity\scratch\sih-projects\KisanConnect\KisanConnect_3Files_Codebook.pdf"
+    out_pdf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "KisanConnect_3Files_Codebook.pdf")
     generate_pdf(out_pdf)
